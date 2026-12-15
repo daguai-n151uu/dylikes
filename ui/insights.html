@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DYLikes 洞察面板</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="insights.css">
+  <script src="../vendor/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <strong>DYLikes 洞察面板</strong>
+    <span class="muted">点击任意图表元素 → 打开看板并带上对应筛选</span>
+    <span class="spacer"></span>
+    <button id="theme-btn" title="切换深浅主题">主题</button>
+    <a class="nav-link" href="board.html">← 返回看板</a>
+  </header>
+  <main class="insights">
+    <section class="stats-cards">
+      <div class="stat"><div class="label">总条数</div><div class="value" id="stat-total">-</div></div>
+      <div class="stat"><div class="label">分类覆盖率</div><div class="value" id="stat-coverage">-</div></div>
+      <div class="stat"><div class="label">最集中分类</div><div class="value" id="stat-top-cat">-</div></div>
+      <div class="stat"><div class="label">最常赞作者</div><div class="value" id="stat-top-author">-</div></div>
+    </section>
+    <section class="charts">
+      <article class="chart-card">
+        <h3>1. 分类分布（点击扇区筛分类）</h3>
+        <div class="canvas-wrap"><canvas id="chart-category"></canvas></div>
+      </article>
+      <article class="chart-card">
+        <h3>2. 兴趣漂移 · 最近/中期/早期三段（点击色块筛分类+时段）</h3>
+        <div class="canvas-wrap"><canvas id="chart-drift"></canvas></div>
+      </article>
+      <article class="chart-card">
+        <h3>3. 常赞作者 Top 20（点击条筛作者）</h3>
+        <div class="canvas-wrap tall"><canvas id="chart-authors"></canvas></div>
+      </article>
+      <article class="chart-card">
+        <h3>4. 内容年代 · 发布年份（点击柱筛年份）</h3>
+        <div class="canvas-wrap"><canvas id="chart-year"></canvas></div>
+      </article>
+      <article class="chart-card">
+        <h3>5. 时长偏好（点击柱筛时长桶）</h3>
+        <div class="canvas-wrap"><canvas id="chart-duration"></canvas></div>
+      </article>
+      <article class="chart-card">
+        <h3>6. 类型占比（点击扇区筛类型）</h3>
+        <div class="canvas-wrap"><canvas id="chart-type"></canvas></div>
+      </article>
+      <article class="chart-card wide">
+        <h3>7. 话题标签 Top 30（点击标签筛标签）</h3>
+        <div id="tag-cloud" class="tag-cloud"></div>
+      </article>
+    </section>
+    <div id="empty" class="empty hidden">暂无数据：请先打开抖音「喜欢」页采集一些视频。</div>
+    <div id="msg" class="msg"></div>
+  </main>
+  <script type="module" src="insights.js"></script>
+</body>
+</html>
