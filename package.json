@@ -1,0 +1,13 @@
+{
+  "name": "dylikes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "抖音喜欢内容库（浏览器扩展，无构建原生 JS）",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.2.9"
+  }
+}

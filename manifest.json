@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "DYLikes - 抖音喜欢内容库",
+  "version": "0.1.0",
+  "description": "本地采集抖音喜欢列表并分类检索",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.douyin.com/*"],
+  "optional_host_permissions": ["https://*/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "ui/popup.html" },
+  "content_scripts": [
+    { "matches": ["https://www.douyin.com/*"], "js": ["collector/endpoints.js", "collector/hook.js"], "run_at": "document_start", "world": "MAIN" },
+    { "matches": ["https://www.douyin.com/*"], "js": ["collector/endpoints.js", "collector/selectors.js", "collector/parser.js", "collector/scheduler.js", "ui/overlay.js", "collector/content.js"], "run_at": "document_idle" }
+  ],
+  "web_accessible_resources": [
+    { "resources": ["ui/*", "vendor/*", "classifier/default-rules.json", "store/*"], "matches": ["https://www.douyin.com/*"] }
+  ]
+}
