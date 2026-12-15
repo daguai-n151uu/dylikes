@@ -1,0 +1,66 @@
+{
+  "status_code": 0,
+  "has_more": 1,
+  "cursor": 1234567890,
+  "aweme_list": [
+    {
+      "aweme_id": "7300000000000000001",
+      "desc": "红烧肉家常做法 一口下去太满足 #美食 #下饭菜",
+      "create_time": 1708992000,
+      "duration": 45000,
+      "author": { "uid": "10001", "nickname": "爱做饭的小王" },
+      "text_extra": [
+        { "hashtag_name": "美食" },
+        { "hashtag_name": "下饭菜" }
+      ],
+      "video": {
+        "cover": { "url_list": ["https://p3-pc-sign.douyinpic.com/cover1.jpg"] },
+        "duration": 45000
+      },
+      "statistics": { "digg_count": 12000, "comment_count": 300, "collect_count": 800, "share_count": 90 }
+    },
+    {
+      "aweme_id": "7300000000000000002",
+      "desc": "周末自驾去了川西 沿途风景太治愈了 #旅行 #自驾游",
+      "create_time": 1708991000,
+      "duration": 82000,
+      "author": { "uid": "10002", "nickname": "在路上的阿杰" },
+      "text_extra": [
+        { "hashtag_name": "旅行" },
+        { "hashtag_name": "自驾游" }
+      ],
+      "video": {
+        "cover": { "url_list": ["https://p3-pc-sign.douyinpic.com/cover2.jpg"] },
+        "duration": 82000
+      },
+      "statistics": { "digg_count": 5600, "comment_count": 120, "collect_count": 220, "share_count": 30 }
+    },
+    {
+      "aweme_id": "7300000000000000003",
+      "desc": "猫咪第一次见到雪 反应太搞笑了 #萌宠 #猫咪",
+      "create_time": 1708980000000,
+      "author": { "uid": "10003", "nickname": "铲屎官日常" },
+      "text_extra": [
+        { "hashtag_name": "#萌宠" },
+        { "hashtag_name": "猫咪" }
+      ],
+      "duration": 15000,
+      "images": [
+        { "url_list": ["https://p3-pc-sign.douyinpic.com/img1.jpg"] },
+        { "url_list": ["https://p3-pc-sign.douyinpic.com/img2.jpg"] }
+      ],
+      "statistics": { "digg_count": 88000, "comment_count": 2100, "collect_count": 4300, "share_count": 700 }
+    },
+    {
+      "aweme_id": "7300000000000000004",
+      "desc": "实况照片记录落日 #旅行 #livephoto",
+      "create_time": 1708960000,
+      "duration": 9000,
+      "live_photo": true,
+      "author": { "uid": "10002", "nickname": "在路上的阿杰" },
+      "text_extra": [{ "hashtag_name": "旅行" }],
+      "images": [{ "url_list": ["https://p3-pc-sign.douyinpic.com/live1.jpg"] }],
+      "statistics": {}
+    }
+  ]
+}
