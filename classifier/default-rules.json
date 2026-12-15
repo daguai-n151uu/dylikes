@@ -1,15 +1,15 @@
 [
   { "id": "r_food", "name": "美食", "color": "#e06666", "order": 1, "include": ["美食", "探店", "下饭菜", "做饭", "红烧肉", "火锅", "烧烤", "甜品", "早餐", "菜谱"], "exclude": ["美食荒漠"], "regex": [], "weight": 1, "enabled": true },
   { "id": "r_travel", "name": "旅行", "color": "#6fa8dc", "order": 2, "include": ["旅行", "旅游", "自驾", "风景", "攻略", "民宿", "露营", "打卡", "海边", "川西"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
-  { "id": "r_knowledge", "name": "知识", "color": "#8e7cc3", "order": 3, "include": ["科普", "知识", "学习", "历史", "物理", "化学", "数学", "英语", "读书", "冷知识"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
+  { "id": "r_knowledge", "name": "知识", "color": "#8e7cc3", "order": 3, "include": ["科普", "知识", "学习", "历史", "物理", "化学", "数学", "英语", "读书", "冷知识", "劳动", "职场"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
   { "id": "r_music", "name": "音乐", "color": "#f6b26b", "order": 4, "include": ["音乐", "翻唱", "唱歌", "吉他", "钢琴", "歌曲", "演唱会", "现场", "BGM", "旋律"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
   { "id": "r_movie", "name": "影视", "color": "#93c47d", "order": 5, "include": ["电影", "电视剧", "影评", "剧情", "解说", "综艺", "片段", "结局", "角色", "预告"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
   { "id": "r_funny", "name": "搞笑", "color": "#76a5af", "order": 6, "include": ["搞笑", "沙雕", "段子", "笑死", "喜剧", "整活", "离谱", "社死", "幽默", "名场面"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
-  { "id": "r_life", "name": "生活", "color": "#c27ba0", "order": 7, "include": ["生活", "日常", "vlog", "收纳", "家居", "清洁", "好物", "技巧", "省钱", "记录"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
-  { "id": "r_tech", "name": "科技", "color": "#3d85c6", "order": 8, "include": ["科技", "数码", "手机", "电脑", "测评", "AI", "编程", "代码", "芯片", "开箱"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
+  { "id": "r_life", "name": "生活", "color": "#c27ba0", "order": 7, "include": ["生活", "日常", "vlog", "收纳", "家居", "清洁", "好物", "技巧", "省钱", "记录", "妙招"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
+  { "id": "r_tech", "name": "科技", "color": "#3d85c6", "order": 8, "include": ["科技", "数码", "手机", "电脑", "测评", "AI", "编程", "代码", "芯片", "开箱", "deepseek", "gpt", "gemini", "claude", "chatgpt", "codex", "大模型", "token", "github", "开源", "浏览器", "搞机", "网络"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
   { "id": "r_fitness", "name": "健身", "color": "#e69138", "order": 9, "include": ["健身", "减肥", "运动", "跑步", "瑜伽", "增肌", "腹肌", "拉伸", "减脂", "训练"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
   { "id": "r_pet", "name": "宠物", "color": "#a64d79", "order": 10, "include": ["宠物", "萌宠", "猫咪", "狗狗", "铲屎官", "猫", "狗", "仓鼠", "兔兔", "动物"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
   { "id": "r_fashion", "name": "穿搭", "color": "#d5a6bd", "order": 11, "include": ["穿搭", "时尚", "美妆", "护肤", "发型", "口红", "衣服", "配色", "化妆", "显瘦"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
   { "id": "r_farm", "name": "三农", "color": "#b6d7a8", "order": 12, "include": ["农村", "乡村", "三农", "种地", "农民", "庄稼", "果园", "养殖", "田间", "乡土"], "exclude": [], "regex": [], "weight": 1, "enabled": true },
-  { "id": "r_emotion", "name": "情感", "color": "#ea9999", "order": 13, "include": ["情感", "恋爱", "婚姻", "感情", "分手", "心理", "治愈", "陪伴", "家庭", "情绪"], "exclude": [], "regex": [], "weight": 1, "enabled": true }
+  { "id": "r_emotion", "name": "情感", "color": "#ea9999", "order": 13, "include": ["情感", "恋爱", "婚姻", "感情", "分手", "心理", "治愈", "陪伴", "家庭", "情绪", "情侣", "crush", "星座"], "exclude": [], "regex": [], "weight": 1, "enabled": true }
 ]
