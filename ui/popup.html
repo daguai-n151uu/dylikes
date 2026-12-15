@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>DYLikes - 抖音喜欢内容库</title>
+  <link rel="stylesheet" href="theme.css">
+  <style>
+    body { width: 300px; }
+    .popup { padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+    h1 { font-size: 15px; margin: 0; }
+    .count { font-size: 22px; font-weight: 700; }
+    .row { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+    .btns { display: flex; gap: 6px; flex-wrap: wrap; }
+    .btns button { flex: 1 1 auto; }
+    .msg { margin: 0; font-size: 12px; min-height: 16px; color: var(--ok); }
+    .msg.err { color: var(--err); }
+    .tip { margin: 0; font-size: 11px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="popup">
+    <h1>DYLikes 抖音喜欢内容库</h1>
+    <div id="count" class="count">0 条记录</div>
+    <div id="coverage" class="muted"></div>
+    <label class="row"><input type="checkbox" id="master" checked> 采集总开关（关闭后所有页面停止采集并隐藏悬浮球）</label>
+    <label class="row"><input type="checkbox" id="auto" checked> 打开喜欢页自动增量同步（间隔 5 分钟内不重复触发）</label>
+    <div class="btns">
+      <button id="open-board" class="primary">打开看板</button>
+      <button id="open-insights">打开洞察</button>
+    </div>
+    <div class="btns">
+      <button id="export-csv">导出 CSV</button>
+      <button id="export-json">导出 JSON 备份</button>
+      <button id="import-json">导入 JSON</button>
+    </div>
+    <input type="file" id="import-file" accept=".json,application/json" class="hidden">
+    <p id="msg" class="msg"></p>
+    <p class="tip muted">数据只存在本机浏览器；卸载扩展或清除浏览器数据会全部丢失，请定期导出备份。JSON 备份不含 API Key。</p>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

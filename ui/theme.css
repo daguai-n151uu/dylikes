@@ -1,0 +1,83 @@
+/* 共享主题变量：跟随系统深浅色，可被 data-theme 手动覆盖 */
+:root {
+  --bg: #f5f6f8;
+  --fg: #1c1f23;
+  --muted: #6b7280;
+  --card: #ffffff;
+  --border: #e3e6ea;
+  --accent: #fe2c55;
+  --accent-fg: #ffffff;
+  --ok: #1a8f5c;
+  --warn: #c77700;
+  --err: #d93025;
+  --hover: #eef0f3;
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  --radius: 10px;
+  --gap: 12px;
+}
+
+:root[data-theme="dark"] {
+  --bg: #14171a;
+  --fg: #e8eaed;
+  --muted: #9aa0a6;
+  --card: #1e2227;
+  --border: #2c3238;
+  --accent: #fe2c55;
+  --accent-fg: #ffffff;
+  --ok: #34c784;
+  --warn: #f2a541;
+  --err: #ff6b5e;
+  --hover: #272c33;
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14171a;
+    --fg: #e8eaed;
+    --muted: #9aa0a6;
+    --card: #1e2227;
+    --border: #2c3238;
+    --accent: #fe2c55;
+    --accent-fg: #ffffff;
+    --ok: #34c784;
+    --warn: #f2a541;
+    --err: #ff6b5e;
+    --hover: #272c33;
+    --shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 14px/1.5 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: var(--fg);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 5px 10px;
+}
+
+button { cursor: pointer; }
+button:hover { background: var(--hover); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-primary, button.primary {
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-color: var(--accent);
+}
+.btn-primary:hover, button.primary:hover { filter: brightness(1.08); background: var(--accent); }
+
+a { color: var(--accent); }
+
+.hidden { display: none !important; }
+.muted { color: var(--muted); }

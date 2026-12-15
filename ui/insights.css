@@ -1,0 +1,68 @@
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+.spacer { flex: 1; }
+.nav-link { text-decoration: none; padding: 5px 8px; }
+
+.insights { padding: 18px 22px 60px; max-width: 1400px; margin: 0 auto; }
+
+.stats-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+@media (max-width: 820px) { .stats-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.stat {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.stat .label { color: var(--muted); font-size: 12px; margin-bottom: 6px; }
+.stat .value { font-size: 22px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.charts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+@media (max-width: 900px) { .charts { grid-template-columns: 1fr; } }
+.chart-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.chart-card.wide { grid-column: 1 / -1; }
+.chart-card h3 { margin: 0 0 10px; font-size: 14px; }
+.canvas-wrap { position: relative; height: 260px; }
+.canvas-wrap.tall { height: 460px; }
+
+.tag-cloud { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 6px 0 4px; }
+.tag-btn {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--accent);
+  border-radius: 999px;
+  padding: 2px 10px;
+  cursor: pointer;
+  line-height: 1.5;
+}
+.tag-btn:hover { background: var(--hover); }
+.tag-btn .n { color: var(--muted); font-size: 11px; margin-left: 4px; }
+
+.empty { padding: 40px 10px; text-align: center; color: var(--muted); }
+.msg { color: var(--err); padding: 10px 0; }
